@@ -1,2 +1,23 @@
-# Large generated model artifact
-ev-battery/best_battery_soh_model.pkl
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+
+# Temporary files
+*.log
+.DS_Store
+
+# Do NOT ignore these files:
+# app.py
+# best_battery_soh_model.pkl
+# battery_feature_columns.pkl
+# requirements.txt
