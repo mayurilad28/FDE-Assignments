@@ -1,9 +1,14 @@
 import streamlit as st
 import joblib
 import pandas as pd
+import os
 
 # Load trained model and feature columns
-model = joblib.load('best_battery_soh_model.pkl')
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+model_path = os.path.join(BASE_DIR, "best_battery_soh_model.pkl")
+
+model = joblib.load(model_path)
 feature_columns = joblib.load('battery_feature_columns.pkl')
 
 # Application title
